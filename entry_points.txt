@@ -1,0 +1,4 @@
+[console_scripts]
+pocketlora-merge = pocketlora.cli.merge:main
+pocketlora-persona = pocketlora.cli.persona:main
+pocketlora-train = pocketlora.cli.train:main

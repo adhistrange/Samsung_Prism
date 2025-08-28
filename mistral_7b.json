@@ -1,0 +1,22 @@
+{
+    "r": 32,
+    "alpha": 64,
+    "dropout": 0.1,
+    "bias": "none",
+    "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj"
+    ],
+    "task_type": "CAUSAL_LM",
+    "modules_to_save": null,
+    "init_lora_weights": true,
+    "learning_rate": 2e-4,
+    "train_batch_size": 1,
+    "eval_batch_size": 1,
+    "max_steps": 1000,
+    "warmup_steps": 100,
+    "save_steps": 100,
+    "logging_steps": 10
+}
